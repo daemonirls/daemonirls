@@ -1,16 +1,19 @@
-## Hi there 👋
+## Welcome to my profile
+<div align="center">
 
-<!--
-**daemonirls/daemonirls** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<img src="https://skillicons.dev/icons?i=go,c,neovim,linux" alt="Go, C, Neovim, Linux" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Red Team · Malware development · Malware analysis · Linux internals · Dev tooling**
+
+</div>
+
+---
+
+**Stack** — Go · C · Neovim
+
+**Focus** — offensive security and low-level engineering: red team tooling, malware development and analysis, Linux internals, dev tools.
+
+---
+
+
