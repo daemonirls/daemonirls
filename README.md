@@ -4,7 +4,7 @@
 
 <img src="https://skillicons.dev/icons?i=go,c,neovim,linux" alt="Go, C, Neovim, Linux" />
 
-**Red Team · Malware development · Malware analysis · Linux internals · Dev tooling**
+**Red Team · Malware development · Malware analysis · Windows/Linux internals · Dev tooling**
 
 </div>
 
